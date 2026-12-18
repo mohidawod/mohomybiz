@@ -1,0 +1,6 @@
+# MOHO Agency — robots.txt
+# Replace YOUR-DOMAIN.example with the live domain before deployment.
+User-agent: *
+Allow: /
+
+Sitemap: https://mohomybiz.com/sitemap.xml

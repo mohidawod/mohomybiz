@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="hero-map-title hero-map-desc">
+  <title id="hero-map-title">خريطة ونشاط تجاري على خرائط قوقل</title>
+  <desc id="hero-map-desc">رسم مسطح يوضح خريطة طريق، ودبوس موقع، وبطاقة ملف تجاري بتقييم بالنجوم وعلامة توثيق.</desc>
+  <defs>
+    <clipPath id="hero-map-clip">
+      <rect x="92" y="70" width="424" height="430" rx="48"/>
+    </clipPath>
+    <path id="hero-map-star" d="M10 1.5l2.55 5.17 5.7.83-4.13 4.02.98 5.68L10 14.52 4.9 17.2l.98-5.68L1.75 7.5l5.7-.83L10 1.5z"/>
+  </defs>
+
+  <!-- Soft, flat backdrop shapes -->
+  <circle cx="328" cy="292" r="248" fill="#EDF5FE"/>
+  <circle cx="550" cy="104" r="42" fill="#D9EAFB"/>
+  <circle cx="85" cy="466" r="27" fill="#D9EAFB"/>
+  <path d="M94 111c19-20 46-22 66-7" fill="none" stroke="#79B2F1" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15"/>
+  <circle cx="571" cy="404" r="5" fill="#79B2F1"/>
+  <circle cx="589" cy="424" r="3" fill="#B9D6F7"/>
+  <circle cx="553" cy="426" r="3" fill="#B9D6F7"/>
+
+  <!-- Map board -->
+  <rect x="104" y="90" width="424" height="430" rx="48" fill="#D8E7F8" opacity=".7"/>
+  <rect x="92" y="70" width="424" height="430" rx="48" fill="#FFFFFF" stroke="#D6E4F4" stroke-width="3"/>
+  <g clip-path="url(#hero-map-clip)">
+    <rect x="92" y="70" width="424" height="430" fill="#F4F9FF"/>
+
+    <!-- City blocks -->
+    <rect x="122" y="102" width="112" height="104" rx="22" fill="#E4F0FD"/>
+    <rect x="356" y="100" width="130" height="110" rx="22" fill="#E4F0FD"/>
+    <rect x="122" y="326" width="104" height="146" rx="22" fill="#E4F0FD"/>
+    <rect x="386" y="308" width="102" height="162" rx="22" fill="#E4F0FD"/>
+    <rect x="148" y="132" width="44" height="34" rx="8" fill="#D2E5FA"/>
+    <rect x="398" y="124" width="54" height="28" rx="8" fill="#D2E5FA"/>
+    <rect x="148" y="358" width="42" height="52" rx="8" fill="#D2E5FA"/>
+    <rect x="410" y="336" width="48" height="38" rx="8" fill="#D2E5FA"/>
+
+    <!-- Main roads -->
+    <path d="M258 52c-6 112 22 196 3 292-11 55-9 112 0 178" fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+    <path d="M258 52c-6 112 22 196 3 292-11 55-9 112 0 178" fill="none" stroke="#D3E5FA" stroke-width="24" stroke-linecap="round"/>
+    <path d="M72 266c78-14 132-2 188 2 92 7 172-6 252-22 32-6 56-10 78-22" fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+    <path d="M72 266c78-14 132-2 188 2 92 7 172-6 252-22 32-6 56-10 78-22" fill="none" stroke="#D3E5FA" stroke-width="24" stroke-linecap="round"/>
+
+    <!-- Highlighted route -->
+    <path d="M145 446c46-56 100-61 145-110 36-39 37-68 84-82 41-12 81-7 103-32" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+    <path d="M145 446c46-56 100-61 145-110 36-39 37-68 84-82 41-12 81-7 103-32" fill="none" stroke="#2B8AEB" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 16"/>
+    <circle cx="152" cy="296" r="7" fill="#FFFFFF" stroke="#2B8AEB" stroke-width="4"/>
+    <circle cx="452" cy="212" r="7" fill="#FFFFFF" stroke="#2B8AEB" stroke-width="4"/>
+  </g>
+
+  <!-- Location pin -->
+  <ellipse cx="436" cy="257" rx="36" ry="9" fill="#B9D4F2"/>
+  <path d="M430 30c-49 0-88 39-88 88 0 65 88 152 88 152s88-87 88-152c0-49-39-88-88-88z" fill="#2B8AEB"/>
+  <circle cx="430" cy="118" r="31" fill="#FFFFFF"/>
+
+  <!-- Business profile card -->
+  <rect x="51" y="266" width="318" height="260" rx="28" fill="#C9DDF6" opacity=".75"/>
+  <rect x="45" y="254" width="318" height="260" rx="28" fill="#FFFFFF" stroke="#D6E4F4" stroke-width="3"/>
+
+  <!-- Store avatar -->
+  <rect x="72" y="279" width="50" height="50" rx="15" fill="#EAF3FE"/>
+  <path d="M97 292c-7.2 0-12.5 5.2-12.5 12.2 0 9.1 12.5 19.8 12.5 19.8s12.5-10.7 12.5-19.8c0-7-5.3-12.2-12.5-12.2z" fill="#2B8AEB"/>
+  <circle cx="97" cy="304.5" r="4.2" fill="#FFFFFF"/>
+
+  <!-- Profile heading -->
+  <rect x="138" y="284" width="146" height="16" rx="8" fill="#2B8AEB"/>
+  <rect x="138" y="312" width="92" height="10" rx="5" fill="#B7C5D7"/>
+  <circle cx="327" cy="295" r="18" fill="#2B8AEB"/>
+  <path d="M319 295l6 6 10-12" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="72" y="345" width="264" height="2" rx="1" fill="#EAF1F9"/>
+
+  <!-- Rating row -->
+  <g fill="#2B8AEB">
+    <use href="#hero-map-star" x="68" y="359"/>
+    <use href="#hero-map-star" x="94" y="359"/>
+    <use href="#hero-map-star" x="120" y="359"/>
+    <use href="#hero-map-star" x="146" y="359"/>
+    <use href="#hero-map-star" x="172" y="359"/>
+  </g>
+  <rect x="249" y="364" width="61" height="10" rx="5" fill="#DDE7F2"/>
+
+  <!-- Profile details -->
+  <rect x="72" y="398" width="240" height="12" rx="6" fill="#D4DFED"/>
+  <rect x="72" y="422" width="186" height="12" rx="6" fill="#E2EAF4"/>
+  <rect x="72" y="446" width="124" height="12" rx="6" fill="#E2EAF4"/>
+
+  <!-- Profile actions -->
+  <rect x="72" y="476" width="102" height="24" rx="12" fill="#EAF3FE"/>
+  <circle cx="88" cy="488" r="5" fill="#2B8AEB"/>
+  <rect x="99" y="484" width="58" height="8" rx="4" fill="#9FC4EF"/>
+  <rect x="184" y="476" width="38" height="24" rx="12" fill="#EAF3FE"/>
+  <rect x="197" y="484" width="12" height="8" rx="4" fill="#9FC4EF"/>
+</svg>
